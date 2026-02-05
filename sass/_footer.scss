@@ -1,0 +1,20 @@
+footer{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+
+    margin-top: 70px;
+    .links{
+        display: flex
+        ;
+        gap: 50px;
+    }
+}
+.end{
+    padding: 13px;
+    display: flex;
+    justify-content: center;
+    background-color: #1C1814;
+    margin-top: 50px;
+}
